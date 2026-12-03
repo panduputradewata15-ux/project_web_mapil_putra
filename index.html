@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Jurusan TKJ | SMKN 1 Rasau Jaya</title>
+  <meta name="description" content="Profil Jurusan Teknik Komputer dan Jaringan (TKJ) SMKN 1 Rasau Jaya.">
+  <style>
+:root{color-scheme:dark;
+      --bg:#060b18;
+      --bg2:#0a1226;
+      --card:rgba(255,255,255,.05);
+      --line:rgba(140,180,255,.18);
+      --ink:#e8f0ff;
+      --muted:#9db0d3;
+      --cyan:#22d3ee;
+      --blue:#3b82f6;
+      --pink:#f472b6;
+      --red:#ff0000ff;
+      --ice:#d2d2fdff;
+      --grad:linear-gradient(90deg,var(--ice),var(--ice),var(--blue))}
+    
+
+    
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;
+     scroll-padding-top:80px}
+body{margin:0;
+     font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;
+     line-height:1.65;
+     color:var(--ink);
+     background:var(--bg)}
+img{width:100%;
+    max-width:100%;
+    height:auto;
+    display:block}
+:focus-visible{outline:3px solid var(--cyan);
+               outline-offset:2px}
+    
+    /*header*/
+.site-header{padding:84px 5% 0;
+             max-width:1160px;
+             margin:auto}
+.brand{color:var(--ink);
+       text-decoration:none;
+       font-weight:800;
+       font-size:1.2rem}
+.brand span{display:block;
+            font-weight:400;
+            font-size:.85rem;
+            color:var(--cyan)}
+    
+    /*tabbar*/
+.tabbar{position:fixed;
+        z-index:20;
+        left:0;
+        right:0;
+        top:0;
+        padding:10px 5%;
+        background:rgba(6,11,24,.85);
+        -webkit-backdrop-filter:blur(14px);
+        backdrop-filter:blur(14px);
+        border-bottom:1px solid var(--line)}
+.tabbar ul{display:flex;
+           gap:6px;
+           max-width:1100px;
+           margin:auto;
+           padding:0;
+           list-style:none}
+.tabbar li{flex:1;
+           min-width:0}
+.tabbar a{display:flex;
+          align-items:center;
+          justify-content:center;
+          gap:8px;
+          padding:8px 2px;
+          border-radius:10px;
+          color:var(--muted);
+          text-decoration:none;
+          font-size:.9rem;
+          font-weight:600;
+          transition:.2s}
+.tabbar a:hover,.tabbar a:focus-visible,.tabbar a:active{color:#ffffff;
+                                                         background:linear-gradient(135deg,#0e7490,#1d4ed8)}
+.tabbar svg{width:20px;
+            height:20px;
+            fill:none;
+            stroke:currentColor;
+            stroke-width:2;
+            stroke-linecap:round;
+            stroke-linejoin:round}
+
+    
+    /*hero*/
+.hero{background:radial-gradient(circle at 15% 30%,rgba(34,211,238,.2),transparent 40%),radial-gradient(circle at 85% 60%,rgba(244,114,182,.16),transparent 40%)}
+.hero-inner{display:grid;
+            grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);
+            align-items:center;
+            gap:40px;
+            max-width:1160px;
+            margin:auto;
+            padding:64px 5%}
+.hero-inner>*{min-width:0}
+.kicker{margin:0 0 12px;
+        color:var(--cyan);
+        font-weight:700;
+        font-family:Consolas,monospace}
+.kicker::before{content:"> "}
+h1{font-size:clamp(2rem,5vw,3.3rem);
+   line-height:1.12;
+   margin:0 0 18px;
+   background:var(--grad);
+   -webkit-background-clip:text;
+   background-clip:text;
+   color:transparent}
+.aksi{display:flex;
+      flex-wrap:wrap;
+      gap:12px}
+
+    
+    /*button*/
+.btn{display:inline-block;
+     padding:12px 26px;
+     border:1px solid var(--cyan);
+     border-radius:999px;
+     background:var(--transparent);
+     color:#fff;
+     font:inherit;
+     font-weight:700;
+     text-decoration:none;
+     box-shadow:0 10px 28px rgba(95, 223, 238, 0.34901960784313724);
+     cursor:pointer;
+     transition:.25s}
+.btn:hover{transform:translateY(-3px);
+           box-shadow:0 10px 28px rgba(201, 46, 95, 0.34901960784313724);
+           border:1px solid var(--red);}
+.btn-line{background:transparent;
+          border-color:var(--cyan)}
+.hero img,.foto{border-radius:18px;
+                border:1px solid var(--line);
+                box-shadow:0 20px 60px rgba(34,211,238,.2)}
+  
+    
+    /*section*/
+.section{padding:64px 5%}
+.section>*{max-width:1100px;
+           margin-left:auto;
+           margin-right:auto}
+.ice,.deep{background:var(--bg2)}
+h2{font-size:clamp(1.5rem,3.5vw,2.1rem);
+   margin-top:0;
+   margin-bottom:28px;
+   line-height:1.2}
+h2::after{content:"";
+          display:block;
+          width:70px;
+          height:4px;
+          margin-top:10px;
+          border-radius:4px;
+          background:var(--grad)}
+.two-col{display:grid;
+         grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+         gap:32px;
+         align-items:center}
+.two-col>*{min-width:0}
+.catatan{color:var(--muted);
+         margin-top:-12px}
+
+    
+    /*profil*/
+.fakta,form,.tabel-wrap,.kompetensi li,.daftar li{background:var(--card);
+                                                  border:1px solid var(--line);
+                                                  border-radius:16px}
+.fakta{margin:0;
+       padding:8px 22px}
+.fakta dt{padding-top:12px;
+          color:var(--cyan);
+          font-weight:700;
+          font-size:.85rem}
+.fakta dd{margin:0;
+          padding-bottom:12px;
+          border-bottom:1px solid var(--line)}
+.fakta dd:last-child{border:0}
+
+
+    /*kompetensi*/
+.kompetensi{display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));
+            gap:18px;padding:0;
+            list-style:none;
+            counter-reset:k}
+.kompetensi li{counter-increment:k;
+               padding:22px;
+               transition:.25s}
+.kompetensi li:hover{transform:translateY(-6px);
+                     border-color:var(--cyan);
+                     box-shadow:0 14px 34px rgba(34,211,238,.18)}
+.kompetensi li::before{content:"0" counter(k);
+                       display:block;
+                       font:800 2rem Consolas,monospace;
+                       color:var(--cyan)}
+.kompetensi strong{display:block;
+                   margin-bottom:6px;
+                   font-size:1.1rem}
+.kompetensi span{color:var(--muted)}
+
+
+    /*fasilitas*/
+.daftar{padding:0;
+        list-style:none}
+.daftar li{margin-bottom:10px;
+           padding:12px 16px}
+
+
+    /*tabel*/
+.tabel-wrap{overflow-x:auto}
+table{width:100%;
+      min-width:600px;
+      border-collapse:collapse}
+caption{text-align:left;
+        padding:14px 16px;
+        font-weight:700;
+        color:var(--cyan)}
+th,td{padding:14px 16px;
+      text-align:left;
+      vertical-align:top;
+      border-top:1px solid var(--line)}
+thead th{background:rgba(59,130,246,.22)}
+tbody tr:hover{background:rgba(34,211,238,.09)}
+
+
+
+    /*formulir*/
+form{display:grid;
+     grid-template-columns:1fr 1fr;
+     gap:18px 24px;
+     padding:28px}
+.baris{display:flex;
+       flex-direction:column;
+       gap:6px;
+       min-width:0}
+.lebar{grid-column:1/-1}
+label{font-weight:700;
+      font-size:.9rem}
+    
+input,select,textarea{width:100%;
+                      font:inherit;
+                      padding:12px;
+                      border:1px solid var(--line);
+                      border-radius:10px;
+                      background:#0b142b;
+                      color:var(--ink)}
+.baris .btn{align-self:flex-start}
+
+
+    /*/footer*/
+.site-footer{padding:28px 5%;
+             text-align:center;
+             color:var(--muted);
+             font-size:.9rem;
+             border-top:1px solid var(--line)}
+
+    @media (max-width:800px){
+ html{scroll-padding-top:20px}
+ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+ .site-header{padding-top:16px}
+ .tabbar{top:auto;
+         bottom:0;
+         padding:6px 6px calc(6px + env(safe-area-inset-bottom));
+         border-top:1px solid var(--line);
+         border-bottom:0}
+ .tabbar ul{gap:2px}
+ .tabbar a{flex-direction:column;
+           gap:2px;
+           font-size:.62rem}
+ .hero-inner,.two-col,form{grid-template-columns:minmax(0,1fr)}
+ .hero-inner{padding-top:36px}
+ .section{padding:44px 5%}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="#beranda">TKJ BY Putra pro player <span>SMKN 1 Rasau Jaya</span></a>
+  </header>
+
+  <main>
+    <section id="beranda" class="hero">
+      <div class="hero-inner">
+      <div class="hero-text">
+        <p class="kicker">Jurusan Teknik Komputer dan Jaringan</p>
+        <h1>Dari kabel LAN sampai server, kami belajar menghubungkan semuanya.</h1>
+        <p>TKJ SMKN 1 Rasau Jaya membekali siswa dengan keterampilan merakit komputer, membangun jaringan, dan mengelola server, siap kerja maupun melanjutkan kuliah.</p>
+        <p class="aksi"><a class="btn" href="#kompetensi">Lihat kompetensi</a><a class="btn btn-line" href="#kunjungan">Isi buku tamu</a></p>
+      </div>
+      <img src="assets/topologi-jaringan1.jpg" alt="Ilustrasi topologi jaringan: router, switch, server, PC, dan laptop" width="640" height="420">
+      </div>
+    </section>
+
+    <section id="profil" class="section">
+<h2>Profil Jurusan</h2>
+<div class="two-col">
+<p>Teknik Komputer dan Jaringan (TKJ) adalah program keahlian yang mempelajari cara kerja perangkat komputer, jaringan, dan sistem server. Siswa belajar langsung di laboratorium, dari memasang kabel UTP sampai mengatur lalu lintas data di router.</p>
+<dl class="fakta">
+          <dt>Satuan pendidikan</dt><dd>SMKN 1 Rasau Jaya</dd>
+          <dt>Program keahlian</dt><dd>Teknik Komputer dan Jaringan</dd>
+          <dt>Lama belajar</dt><dd>1,49tahun (kelas X, XI, )</dd>
+          <dt>Prospek lulusan</dt><dd>Teknisi jaringan, administrator server, teknisi IT, wirausaha, atau kuliah</dd>
+        </dl>
+</div>
+</section>
+
+    <section id="kompetensi" class="section deep">
+      <h2>Kompetensi yang Dipelajari</h2>
+      <ol class="kompetensi">
+        <li><strong>Perakitan dan perawatan komputer</strong><span>Merakit PC, menginstal sistem operasi, dan memperbaiki kerusakan dasar.</span></li>
+        <li><strong>Jaringan lokal (LAN)</strong><span>Membuat kabel UTP, memasang switch, dan membagi alamat IP.</span></li>
+        <li><strong>Router dan jaringan nirkabel</strong><span>Mengatur router, hotspot, dan koneksi Wi-Fi.</span></li>
+        <li><strong>Administrasi server</strong><span>Mengelola server Linux: web, DNS, dan berbagi berkas.</span></li>
+        <li><strong>Keamanan jaringan</strong><span>Mengamankan jaringan dengan firewall dan pengaturan akses.</span></li>
+      </ol>
+    </section>
+
+    <section id="fasilitas" class="section ice">
+<h2>Fasilitas</h2>
+<div class="two-col">
+<img class="foto" src="assets/lab-komputer1.jpg" alt="Ilustrasi laboratorium komputer dengan tiga meja dan monitor" width="640" height="400">
+<div><p>Kegiatan praktik berlangsung di laboratorium yang dilengkapi:</p>
+<ul class="daftar">
+            <li>Komputer praktik untuk setiap siswa</li>
+            <li>Perangkat jaringan: router, switch, dan access point</li>
+            <li>Peralatan kabel: tang crimping, LAN tester, dan kabel UTP</li>
+            <li>Server latihan dan koneksi internet</li>
+          </ul></div>
+</div>
+</section>
+
+    <section id="jadwal" class="section">
+      <h2>Jadwal Kelas XI TKJ</h2>
+      
+      
+      <div class="tabel-wrap">
+        <table>
+          <caption>Jadwal pelajaran produktif TKJ</caption>
+          <thead>
+            <tr><th scope="col">Hari</th><th scope="col">Jam</th><th scope="col">Mata pelajaran</th><th scope="col">Tempat</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Senin</th><td>(07.00-12.00)<br>(12.00-15.15)-</td><td>KK-B.ing</td><td>(Lab Komputer1)<br>(Kelas)</td></tr>
+            <tr><th scope="row">Selasa</th><td>(07.30-10.00)<br>(10.00-13.00)<br>(13.00-15.15)</td><td>kk-mapil-b.indo</td><td>(Lab Komputer1)<br>(kelas)</td></tr>
+            <tr><th scope="row">Rabu</th><td>(07.00-08.30)<br>(08.30-12.00)<br>(12.00-15.15)</td><td>si-kk-pkk</td><td>(Lab komputer1)<br>(kelas)</td></tr>
+            <tr><th scope="row">Kamis</th><td>(07.00-09.30)<br>(09.30-12.00)<br>(12.00-15.15)</td><td>kk-olga-bk-mtk</td><td>(Lab komputer1)<br>(kelas)</td></tr>
+            <tr><th scope="row">Jumat</th><td>(07.30-11.00)</td><td>agama-ppa</td><td>kelas</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="kunjungan" class="section ice">
+      <h2>Buku Tamu Kunjungan</h2>
+      <p class="catatan">Ingin tahu lebih banyak tentang jurusan TKJ? Tinggalkan pesan di sini.</p>
+      <form action="https://formspree.io/f/xeagbkky" method="post">
+        <div class="baris">
+          <label for="nama">Nama lengkap</label>
+          <input type="text" id="nama" name="nama" placeholder="Contoh: Budi Santoso" required>
+        </div>
+        <div class="baris">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+        </div>
+        <div class="baris">
+          <label for="asal">Asal sekolah atau instansi</label>
+          <input type="text" id="asal" name="asal" placeholder="Contoh: SMPN 2 Rasau Jaya">
+        </div>
+        <div class="baris">
+          <label for="tanggal">Tanggal berkunjung</label>
+          <input type="date" id="tanggal" name="tanggal">
+        </div>
+        <div class="baris">
+          <label for="keperluan">Keperluan</label>
+          <select id="keperluan" name="keperluan">
+            <option>Mencari informasi jurusan</option>
+            <option>Kunjungan industri</option>
+            <option>Kerja sama</option>
+            <option>Lainnya</option>
+          </select>
+        </div>
+        <div class="baris lebar">
+          <label for="pesan">Pesan</label>
+          <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis pertanyaan atau pesan Anda"></textarea>
+        </div>
+        <div class="baris lebar">
+          <button type="submit" class="btn">Kirim pesan</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Jurusan TKJ SMKN 1 Rasau Jaya. Dibuat oleh Pandu Putra Dewata, XI TKJ.</p>
+  </footer>
+
+  <nav class="tabbar" aria-label="Menu utama">
+    <ul>
+      <li><a href="#beranda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg>Beranda</a></li>
+      <li><a href="#profil"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Profil</a></li>
+      <li><a href="#kompetensi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14.5L7 22l5-3 5 3-1.5-7.5"/></svg>Kompetensi</a></li>
+      <li><a href="#fasilitas"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>Fasilitas</a></li>
+      <li><a href="#jadwal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Jadwal</a></li>
+      <li><a href="#kunjungan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.5 7.2L3 21l1.8-5.5A8 8 0 1 1 21 12z"/></svg>Tamu</a></li>
+    </ul>
+  </nav>
+
+</body>
+</html>
